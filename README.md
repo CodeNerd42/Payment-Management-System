@@ -1,4 +1,4 @@
-# ZetaProject - Payments Management System
+# Payment-Management-System
 
 A modern payments management system built with Vue.js 3, TypeScript, and Vite. This project provides a robust solution for handling payment workflows and management.
 
@@ -21,8 +21,8 @@ A modern payments management system built with Vue.js 3, TypeScript, and Vite. T
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/priyanshu936932/Payments-Management-System.git
-cd Payments-Management-System.git
+git clone https://github.com/CodeNerd42/Payment-Management-System.git
+cd Payment-Management-System
 ```
 
 2. Install dependencies:
@@ -99,13 +99,11 @@ npm run test
 ## 📁 Project Structure
 
 ```
-ZetaProject/
-├── Payments Management System/   # Main application directory
-│   ├── src/                      # Source files
-│   ├── package.json              # Application dependencies
-│   └── ...
-├── package.json                  # Root package configuration
-└── README.md                     # Project documentation
+Payment-Management-System/
+├── src/                      # Source files
+├── tests/                    # Test files
+├── package.json              # Application dependencies
+└── README.md                 # Project documentation
 ```
 
 ## 🧪 Testing
@@ -132,9 +130,9 @@ This project is private and proprietary.
 
 ## 👤 Author
 
-**priyanshu936932**
+**CodeNerd42**
 
-- GitHub: [@priyanshu936932](https://github.com/priyanshu936932)
+- GitHub: [@CodeNerd42](https://github.com/CodeNerd42)
 
 ## 📧 Support
 
@@ -142,4 +140,4 @@ For support, please open an issue in the GitHub repository.
 
 ---
 
-⭐ If you find this project helpful, please consider giving it a star!# Payments-Management-System
+⭐ If you find this project helpful, please consider giving it a star!
